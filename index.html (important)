@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TARLA NOEL | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#0ea5e9",
+            darkbg: "#0f172a",
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-darkbg text-gray-200 scroll-smooth">
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 w-full bg-darkbg/80 backdrop-blur-lg z-50">
+    <nav class="max-w-6xl mx-auto flex items-center justify-between p-4">
+      <h1 class="text-2xl font-bold text-primary">TARLA NOEL</h1>
+      <ul class="flex space-x-6 text-sm uppercase">
+        <li><a href="#home" class="hover:text-primary">Home</a></li>
+        <li><a href="#about" class="hover:text-primary">About</a></li>
+        <li><a href="#projects" class="hover:text-primary">Projects</a></li>
+        <li><a href="#contact" class="hover:text-primary">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+
+  <section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-b from-darkbg to-gray-900">
+    <div class="text-center px-6">
+      <h2 class="text-5xl font-bold mb-4">Hi, I'm <span class="text-primary">TARLA NOEL</span></h2>
+      <p class="text-lg text-gray-400 mb-8">A creative designer & developer passionate about turning ideas into reality.</p>
+      <a href="#projects" class="px-6 py-3 bg-primary text-white rounded-full hover:bg-sky-400 transition">View My Work</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+
+  <section id="about" class="min-h-screen flex flex-col md:flex-row items-center justify-center gap-10 px-6 py-20 bg-gray-900">
+    <img src="unnamed.png" alt="TARLA NOEL" class="w-60 h-60 object-cover rounded-full shadow-lg border-4 border-primary" />
+    <div class="max-w-xl">
+      <h3 class="text-3xl font-semibold mb-4 text-primary">About Me</h3>
+      <p class="text-gray-400 leading-relaxed mb-4">
+        I’m a passionate creative who blends design, video, and technology to bring unique stories to life.
+        With a strong eye for detail and a love for innovation, I craft visuals and digital experiences that inspire and connect people.
+      </p>
+      <p class="text-gray-400 leading-relaxed">
+        Whether it’s designing a brand, editing a cinematic video, or building modern web experiences, my goal is to make ideas stand out with purpose and elegance.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+
+  <section id="projects" class="min-h-screen bg-darkbg py-20 px-6">
+    <h3 class="text-3xl font-semibold text-center text-primary mb-12">Projects</h3>
+    <div class="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+      <!-- Graphic Design -->
+      <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition-transform">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Graphic Design Project" class="w-full h-48 object-cover" />
+        <div class="p-6">
+          <h4 class="text-xl font-semibold mb-2 text-white">Graphic Design</h4>
+          <p class="text-gray-400 text-sm mb-4">A visual branding project blending modern typography and minimal composition to create a strong visual identity for a creative brand.</p>
+          <a href="#" class="text-primary hover:underline text-sm">View Project</a>
+        </div>
+      </div>
+      <!-- Videography -->
+      <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition-transform">
+        <img src="https://images.unsplash.com/photo-1581093588401-22c4f1f3b9cd" alt="Videography Project" class="w-full h-48 object-cover" />
+        <div class="p-6">
+          <h4 class="text-xl font-semibold mb-2 text-white">Videography</h4>
+          <p class="text-gray-400 text-sm mb-4">A storytelling film that combines emotion, rhythm, and cinematic visuals to connect deeply with audiences and enhance brand narratives.</p>
+          <a href="#" class="text-primary hover:underline text-sm">Watch Video</a>
+        </div>
+      </div>
+      <!-- Web Development -->
+      <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition-transform">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Web Development Project" class="w-full h-48 object-cover" />
+        <div class="p-6">
+          <h4 class="text-xl font-semibold mb-2 text-white">Web Development</h4>
+          <p class="text-gray-400 text-sm mb-4">A sleek and responsive website built to showcase innovation through clean design, efficient coding, and immersive user experience.</p>
+          <a href="#" class="text-primary hover:underline text-sm">Visit Website</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+
+  <section id="contact" class="min-h-screen flex flex-col items-center justify-center bg-gray-900 text-center px-6">
+    <h3 class="text-3xl font-semibold text-primary mb-4">Get In Touch</h3>
+    <p class="text-gray-400 mb-6 max-w-lg">
+      Have a project or collaboration in mind? Let's create something impactful together.
+    </p>
+    <a href="mailto:tarlanoel19@gmail.com" class="px-8 py-3 bg-primary text-white rounded-full hover:bg-sky-400 transition">Email Me</a>
+  </section>
+
+  <!-- Footer -->
+
+  <footer class="bg-darkbg text-gray-500 text-center py-6">
+    <p>&copy; 2025 TARLA NOEL. All rights reserved.</p>
+  </footer>
+</body>
+</html>
